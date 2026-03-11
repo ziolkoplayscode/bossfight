@@ -1,0 +1,1 @@
+{"level": 0, "exp": 0, "max_health": null, "max_mana": null, "health": null, "mana": null, "status_effects": [], "current_boss": {"name": "Foobar", "max_health": 100, "max_mana": 100, "health": -25, "mana": 100, "spellclass": "None", "dmg": 1, "diff": 1, "statfx": {}}, "materials": {}}

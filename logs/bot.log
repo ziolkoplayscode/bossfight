@@ -1,0 +1,17 @@
+[2026-03-10 15:20:05,950] {client.py:341} WARNING - PyNaCl is not installed, voice will NOT be supported
+[2026-03-10 15:20:05,978] {client.py:666} INFO - logging in using static token
+[2026-03-10 15:20:06,552] {gateway.py:570} INFO - Shard ID None has connected to Gateway (Session ID: 8378ecdda4ae478692236082b39e1f94).
+[2026-03-10 15:20:08,742] {__main__.py:52} INFO - 
+Logged in as: Bossfight - 1480744857688477817
+dpy version: 2.6.4
+
+[2026-03-10 15:20:09,809] {__main__.py:73} INFO - rainwater.83c (1040438267859976262): "bossfight status" in "general" (1424569422403862662) on "The Nikoing" (1424569420566499381)
+[2026-03-10 15:21:39,676] {bot.py:366} ERROR - Ignoring exception in command None
+discord.ext.commands.errors.CommandNotFound: Command "lsitbosses" is not found
+[2026-03-10 15:21:50,125] {bot.py:366} ERROR - Ignoring exception in command None
+discord.ext.commands.errors.CommandNotFound: Command "listbosses" is not found
+[2026-03-10 15:22:06,031] {__main__.py:73} INFO - rainwater.83c (1040438267859976262): "bossfight bosslist" in "general" (1424569422403862662) on "The Nikoing" (1424569420566499381)
+[2026-03-10 16:51:19,971] {gateway.py:575} INFO - Shard ID None has successfully RESUMED session 8378ecdda4ae478692236082b39e1f94.
+[2026-03-10 19:09:03,702] {gateway.py:575} INFO - Shard ID None has successfully RESUMED session 8378ecdda4ae478692236082b39e1f94.
+[2026-03-10 19:46:45,928] {gateway.py:575} INFO - Shard ID None has successfully RESUMED session 8378ecdda4ae478692236082b39e1f94.
+[2026-03-10 20:01:57,434] {gateway.py:575} INFO - Shard ID None has successfully RESUMED session 8378ecdda4ae478692236082b39e1f94.

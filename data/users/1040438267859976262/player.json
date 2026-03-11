@@ -1,0 +1,1 @@
+{"level": 0, "exp": 0, "max_health": null, "max_mana": null, "health": null, "mana": null, "round": 0, "status_effects": [], "current_boss": {"name": "The Archmage", "max_health": 600, "max_mana": 200, "health": 600, "mana": 200, "spellclass": "Generic", "dmg": 1, "diff": 1, "statfx": {}}, "materials": {}}
